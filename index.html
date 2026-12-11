@@ -1,0 +1,1735 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arvin Raquel — Healthcare RCM &amp; Operations Specialist | Medical Virtual Assistant</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Arvin Raquel, Healthcare Revenue Cycle Management (RCM) & Operations Specialist and Medical Virtual Assistant skilled in AthenaPM, AthenaOne, US payer portals, and multi-FTE team leadership."
+    />
+    <meta property="og:title" content="Arvin Raquel — Healthcare RCM & Operations Specialist" />
+    <meta
+      property="og:description"
+      content="Healthcare Revenue Cycle & Operations Leader driving zero-leakage medical billing, SOP governance, AthenaPM/AthenaOne mastery, and 15-FTE team execution."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#090D16" />
+
+    <!-- Google Fonts: Space Grotesk (Headings), Plus Jakarta Sans (Body), JetBrains Mono (Metrics & Dates) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS via CDN (zero build tools required for direct GitHub Pages / Vercel deploy) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              canvas: '#090D16',
+              surface: '#111827',
+              'surface-elevated': '#151E30',
+              cyan: {
+                400: '#22D3EE',
+                500: '#06B6D4',
+              },
+              cobalt: '#3B82F6',
+              emerald: {
+                400: '#34D399',
+                500: '#10B981',
+              },
+              ink: '#F8FAFC',
+              muted: '#94A3B8',
+            },
+            fontFamily: {
+              display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      :root {
+        --bg-canvas: #090D16;
+        --bg-surface: #111827;
+        --bg-surface-hover: #151F32;
+        --border-subtle: rgba(56, 189, 248, 0.16);
+        --border-strong: rgba(34, 211, 238, 0.42);
+        --accent-cyan: #06B6D4;
+        --accent-cyan-bright: #22D3EE;
+        --accent-blue: #3B82F6;
+        --ink-primary: #F8FAFC;
+        --ink-muted: #94A3B8;
+        --status-emerald: #10B981;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        background-color: var(--bg-canvas);
+        color: var(--ink-primary);
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        scroll-padding-top: 5.5rem;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg-canvas);
+        color: var(--ink-primary);
+        overflow-x: hidden;
+        line-height: 1.6;
+        letter-spacing: 0.008em;
+      }
+
+      /* Subtle architectural engineering grid */
+      .ops-grid-bg {
+        background-color: var(--bg-canvas);
+        background-image:
+          radial-gradient(ellipse 75% 45% at 72% -8%, rgba(6, 182, 212, 0.12), transparent 68%),
+          radial-gradient(ellipse 55% 40% at 12% 10%, rgba(59, 130, 246, 0.08), transparent 65%),
+          linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+        background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+        background-position: top center, top left, center top, center top;
+      }
+
+      .font-display {
+        font-family: 'Space Grotesk', system-ui, sans-serif;
+      }
+
+      .font-mono-tabular {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .headline-balance {
+        text-wrap: balance;
+      }
+
+      /* Surface cards with hairline border and single-elevation lift */
+      .ops-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        transition:
+          transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+          border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+          background-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .ops-card-interactive:hover {
+        transform: translateY(-2px);
+        border-color: var(--border-strong);
+        background-color: var(--bg-surface-hover);
+      }
+
+      /* Dark glassmorphic telemetry command card */
+      .telemetry-card {
+        background: linear-gradient(165deg, rgba(17, 24, 39, 0.92) 0%, rgba(12, 18, 30, 0.96) 100%);
+        border: 1px solid rgba(56, 189, 248, 0.24);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        box-shadow:
+          0 24px 48px -24px rgba(0, 0, 0, 0.7),
+          inset 0 1px 0 0 rgba(34, 211, 238, 0.14);
+      }
+
+      /* Accessible keyboard focus rings */
+      :focus-visible {
+        outline: 2px solid var(--accent-cyan-bright);
+        outline-offset: 3px;
+        border-radius: 6px;
+      }
+
+      /* Primary LinkedIn CTA button */
+      .btn-linkedin {
+        background-color: var(--accent-cyan);
+        color: #06101B;
+        font-weight: 700;
+        transition:
+          background-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+          transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .btn-linkedin:hover {
+        background-color: var(--accent-cyan-bright);
+        transform: translateY(-1px);
+        box-shadow: 0 10px 26px -10px rgba(34, 211, 238, 0.55);
+      }
+
+      .btn-linkedin:active {
+        transform: translateY(0);
+      }
+
+      /* Nav active underline indicator */
+      .nav-link {
+        position: relative;
+        color: var(--ink-muted);
+        transition: color 160ms ease;
+      }
+
+      .nav-link:hover,
+      .nav-link[aria-current='true'] {
+        color: var(--ink-primary);
+      }
+
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -6px;
+        height: 2px;
+        background-color: var(--accent-cyan-bright);
+        transform: scaleX(0);
+        transform-origin: left center;
+        transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .nav-link:hover::after,
+      .nav-link[aria-current='true']::after {
+        transform: scaleX(1);
+      }
+
+      /* Segmented control & filter buttons */
+      .tab-btn {
+        color: var(--ink-muted);
+        background-color: transparent;
+        border: 1px solid transparent;
+        transition:
+          color 160ms ease,
+          background-color 160ms ease,
+          border-color 160ms ease;
+      }
+
+      .tab-btn:hover {
+        color: var(--ink-primary);
+        background-color: rgba(34, 211, 238, 0.06);
+      }
+
+      .tab-btn[aria-selected='true'] {
+        color: var(--ink-primary);
+        background-color: rgba(6, 182, 212, 0.16);
+        border-color: rgba(34, 211, 238, 0.42);
+      }
+
+      /* Hero staggered entrance (compositor-only opacity + transform) */
+      @keyframes heroReveal {
+        from {
+          opacity: 0;
+          transform: translateY(12px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .hero-stagger-1 {
+        animation: heroReveal 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        animation-delay: 40ms;
+      }
+      .hero-stagger-2 {
+        animation: heroReveal 460ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        animation-delay: 110ms;
+      }
+      .hero-stagger-3 {
+        animation: heroReveal 480ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        animation-delay: 180ms;
+      }
+      .hero-stagger-4 {
+        animation: heroReveal 500ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        animation-delay: 240ms;
+      }
+      .hero-stagger-5 {
+        animation: heroReveal 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+        animation-delay: 180ms;
+      }
+
+      /* Subtle tab panel transition */
+      @keyframes panelFade {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .panel-enter {
+        animation: panelFade 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+
+      /* Toast notification */
+      .copy-toast {
+        transform: translateY(16px);
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+          opacity 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .copy-toast.is-visible {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      /* Full prefers-reduced-motion compliance */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+        .ops-card-interactive:hover,
+        .btn-linkedin:hover {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body class="ops-grid-bg min-h-screen text-ink selection:bg-cyan-500/30 selection:text-ink">
+    <!-- Skip to main content link for keyboard accessibility -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-cyan-400 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-canvas"
+    >
+      Skip to main content
+    </a>
+
+    <!-- =====================================================================
+         SECTION 1: STICKY DARK NAVIGATION BAR
+         ===================================================================== -->
+    <header
+      id="site-header"
+      class="sticky top-0 z-40 border-b border-sky-400/15 bg-canvas/90 backdrop-blur-md"
+    >
+      <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-3 sm:gap-4 sm:px-6 lg:gap-8 lg:px-8">
+        <!-- Zone 1: Geometric AR Monogram + Arvin Raquel -->
+        <a
+          href="#top"
+          class="flex shrink-0 items-center gap-2 whitespace-nowrap text-ink transition-opacity hover:opacity-90 sm:gap-3"
+          aria-label="Arvin Raquel — Back to top"
+        >
+          <span
+            class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-cyan-400/40 bg-surface font-display text-xs font-bold tracking-tight text-cyan-400 sm:h-9 sm:w-9 sm:text-sm"
+            aria-hidden="true"
+          >
+            AR
+          </span>
+          <span class="flex items-baseline gap-2.5">
+            <span class="font-display text-sm font-bold tracking-tight text-ink sm:text-lg">
+              Arvin Raquel
+            </span>
+            <span
+              class="hidden font-mono-tabular text-xs font-medium text-muted xl:inline"
+            >
+              · Healthcare RCM &amp; Ops
+            </span>
+          </span>
+        </a>
+
+        <!-- Zone 2: Single-line smooth-scroll section links -->
+        <nav
+          aria-label="Primary navigation"
+          class="hidden items-center gap-7 md:flex lg:gap-9"
+        >
+          <a href="#metrics" data-nav-section="metrics" class="nav-link whitespace-nowrap shrink-0 text-sm font-medium">
+            Metrics
+          </a>
+          <a href="#capabilities" data-nav-section="capabilities" class="nav-link whitespace-nowrap shrink-0 text-sm font-medium">
+            Capabilities
+          </a>
+          <a href="#experience" data-nav-section="experience" class="nav-link whitespace-nowrap shrink-0 text-sm font-medium">
+            Experience
+          </a>
+          <a href="#credentials" data-nav-section="credentials" class="nav-link whitespace-nowrap shrink-0 text-sm font-medium">
+            Credentials
+          </a>
+        </nav>
+
+        <!-- Zone 3: Primary LinkedIn CTA + Mobile Drawer Trigger -->
+        <div class="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
+          <a
+            href="https://www.linkedin.com/in/work-araquel"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-linkedin inline-flex min-h-[40px] items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg px-2.5 py-2 text-[11px] sm:gap-2 sm:px-4 sm:text-sm"
+          >
+            <svg class="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+              />
+            </svg>
+            <span>Connect on LinkedIn</span>
+          </a>
+
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            aria-label="Open navigation menu"
+            class="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-sky-400/20 bg-surface text-ink transition-colors hover:border-cyan-400/50 hover:text-cyan-400 md:hidden"
+          >
+            <svg id="menu-icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+            <svg id="menu-icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive Mobile Navigation Drawer -->
+      <div
+        id="mobile-nav-drawer"
+        class="hidden border-t border-sky-400/15 bg-canvas/98 px-4 pb-5 pt-3 md:hidden"
+      >
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-1">
+          <a
+            href="#metrics"
+            data-mobile-nav-link
+            class="flex min-h-[44px] items-center justify-between rounded-lg px-3 text-sm font-medium text-ink transition-colors hover:bg-surface"
+          >
+            <span>Metrics</span>
+            <span class="font-mono-tabular text-xs text-muted">01</span>
+          </a>
+          <a
+            href="#capabilities"
+            data-mobile-nav-link
+            class="flex min-h-[44px] items-center justify-between rounded-lg px-3 text-sm font-medium text-ink transition-colors hover:bg-surface"
+          >
+            <span>Capabilities</span>
+            <span class="font-mono-tabular text-xs text-muted">02</span>
+          </a>
+          <a
+            href="#experience"
+            data-mobile-nav-link
+            class="flex min-h-[44px] items-center justify-between rounded-lg px-3 text-sm font-medium text-ink transition-colors hover:bg-surface"
+          >
+            <span>Experience</span>
+            <span class="font-mono-tabular text-xs text-muted">03</span>
+          </a>
+          <a
+            href="#credentials"
+            data-mobile-nav-link
+            class="flex min-h-[44px] items-center justify-between rounded-lg px-3 text-sm font-medium text-ink transition-colors hover:bg-surface"
+          >
+            <span>Credentials</span>
+            <span class="font-mono-tabular text-xs text-muted">04</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ===================================================================
+           SECTION 2: TYPOGRAPHY & INTERACTIVE RCM COMMAND MATRIX HERO
+           =================================================================== -->
+      <section
+        id="top"
+        aria-labelledby="hero-heading"
+        class="relative border-b border-sky-400/12"
+      >
+        <div
+          id="metrics"
+          class="mx-auto max-w-7xl px-4 pb-16 pt-12 sm:px-6 sm:pb-20 sm:pt-16 lg:px-8 lg:pb-24 lg:pt-20"
+        >
+          <div class="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
+            <!-- Left Column: Positioning Copy & LinkedIn Conversion CTA -->
+            <div class="flex flex-col justify-center lg:col-span-6 xl:col-span-6">
+              <p
+                class="hero-stagger-1 font-mono-tabular text-xs font-medium tracking-[0.14em] text-cyan-400 sm:text-[13px]"
+              >
+                US HEALTHCARE RCM · MEDICAL VA · OPERATIONS LEADERSHIP
+              </p>
+
+              <h1
+                id="hero-heading"
+                class="hero-stagger-2 headline-balance mt-5 font-display text-3xl font-bold leading-[1.12] tracking-tight text-ink sm:text-4xl lg:text-[2.85rem] xl:text-[3.25rem]"
+              >
+                Healthcare Revenue Cycle &amp; Operations Leader Driving Zero-Leakage Medical Billing.
+              </h1>
+
+              <p
+                class="hero-stagger-3 mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-[17px]"
+              >
+                Accomplished Healthcare RCM &amp; Operations Specialist and Medical Virtual Assistant bridging hands-on US billing execution with executive-grade operations leadership—managing multi-functional teams up to <strong class="font-semibold text-ink">15 FTEs</strong>, authoring strategic SOPs, auditing EOB discrepancies, and mastering <strong class="font-semibold text-ink">AthenaPM</strong> and <strong class="font-semibold text-ink">AthenaOne</strong> architectures.
+              </p>
+
+              <div class="hero-stagger-4 mt-8 flex flex-wrap items-center gap-4 sm:gap-6">
+                <a
+                  href="https://www.linkedin.com/in/work-araquel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-linkedin inline-flex min-h-[48px] items-center justify-center gap-2.5 whitespace-nowrap rounded-lg px-6 py-3 text-sm sm:text-base"
+                >
+                  <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+                    />
+                  </svg>
+                  <span>Connect on LinkedIn</span>
+                </a>
+
+                <a
+                  href="#experience"
+                  class="inline-flex min-h-[48px] items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-ink/90 transition-colors hover:text-cyan-400"
+                >
+                  <span>Explore Career Track Record</span>
+                  <span aria-hidden="true" class="text-cyan-400">↓</span>
+                </a>
+              </div>
+
+              <!-- Quiet unboxed executive context line -->
+              <div
+                class="hero-stagger-4 mt-8 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-sky-400/12 pt-6 font-mono-tabular text-xs text-muted"
+              >
+                <span>US Healthcare Staffing &amp; Billing</span>
+                <span aria-hidden="true" class="text-sky-400/40">/</span>
+                <span>CPT &amp; HCPCS Compliance</span>
+                <span aria-hidden="true" class="text-sky-400/40">/</span>
+                <span>Remote US Alignment</span>
+              </div>
+            </div>
+
+            <!-- Right Column: Interactive RCM & Workflow Command Matrix Card -->
+            <div class="hero-stagger-5 flex lg:col-span-6 xl:col-span-6">
+              <div class="telemetry-card flex w-full flex-col justify-between rounded-2xl p-5 sm:p-7">
+                <!-- Card Header -->
+                <div class="flex flex-wrap items-center justify-between gap-2 border-b border-sky-400/15 pb-4">
+                  <div>
+                    <h2 class="font-display text-base font-bold tracking-tight text-ink sm:text-lg">
+                      RCM Operations Command Matrix
+                    </h2>
+                    <p class="mt-0.5 text-xs text-muted">
+                      Verified career metrics &amp; operational workflow checkpoints
+                    </p>
+                  </div>
+                  <span class="font-mono-tabular text-xs font-medium text-emerald-400">
+                    2021–2026 Record
+                  </span>
+                </div>
+
+                <!-- 4 Key Career KPIs -->
+                <div class="mt-5 grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+                  <div class="rounded-xl border border-sky-400/15 bg-canvas/65 p-4">
+                    <div class="font-mono-tabular text-2xl font-semibold tracking-tight text-cyan-400 sm:text-[1.65rem]">
+                      15 FTEs
+                    </div>
+                    <p class="mt-1.5 text-xs font-medium leading-snug text-ink">
+                      Max Multi-Functional Team Supervised
+                    </p>
+                    <p class="mt-1 text-xs text-muted">
+                      Staffing pipelines &amp; 11–15 FTE healthcare operations
+                    </p>
+                  </div>
+
+                  <div class="rounded-xl border border-emerald-500/25 bg-canvas/65 p-4">
+                    <div class="font-mono-tabular text-2xl font-semibold tracking-tight text-emerald-400 sm:text-[1.65rem]">
+                      2x in 6 Mos
+                    </div>
+                    <p class="mt-1.5 text-xs font-medium leading-snug text-ink">
+                      Fast-Track Promotions
+                    </p>
+                    <p class="mt-1 text-xs text-muted">
+                      CSR → SME &amp; Corporate Trainer → Ops Supervisor
+                    </p>
+                  </div>
+
+                  <div class="rounded-xl border border-sky-400/15 bg-canvas/65 p-4">
+                    <div class="font-mono-tabular text-2xl font-semibold tracking-tight text-ink sm:text-[1.55rem]">
+                      AthenaPM / One
+                    </div>
+                    <p class="mt-1.5 text-xs font-medium leading-snug text-ink">
+                      EMR &amp; Practice Management Mastery
+                    </p>
+                    <p class="mt-1 text-xs text-muted">
+                      End-to-end training &amp; billing leakage prevention
+                    </p>
+                  </div>
+
+                  <div class="rounded-xl border border-sky-400/15 bg-canvas/65 p-4">
+                    <div class="font-mono-tabular text-2xl font-semibold tracking-tight text-cobalt sm:text-[1.55rem]">
+                      4 Major Payers
+                    </div>
+                    <p class="mt-1.5 text-xs font-medium leading-snug text-ink">
+                      Direct Portal Navigation
+                    </p>
+                    <p class="mt-1 text-xs text-muted">
+                      BCBS, Cigna, Aetna, Humana + Medicare &amp; Medicaid
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Interactive Operational Focus Inspector -->
+                <div class="mt-6 border-t border-sky-400/15 pt-5">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-mono-tabular text-xs font-medium uppercase tracking-wider text-muted">
+                      Inspect Operational Focus
+                    </span>
+                    <span id="focus-scope-label" class="font-mono-tabular text-xs text-cyan-400">
+                      4 Active Checkpoints
+                    </span>
+                  </div>
+
+                  <!-- Focus Toggle Tabs -->
+                  <div
+                    role="tablist"
+                    aria-label="Inspect Operational Focus"
+                    class="mt-3 flex flex-wrap gap-1.5 rounded-xl border border-sky-400/15 bg-canvas/80 p-1.5"
+                  >
+                    <button
+                      type="button"
+                      role="tab"
+                      id="focus-tab-rcm"
+                      aria-selected="true"
+                      aria-controls="focus-panel"
+                      data-focus-key="rcm"
+                      class="tab-btn min-h-[40px] flex-1 whitespace-nowrap rounded-lg px-2.5 py-2 text-center text-xs font-semibold"
+                    >
+                      RCM &amp; Billing Accuracy
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      id="focus-tab-payer"
+                      aria-selected="false"
+                      aria-controls="focus-panel"
+                      data-focus-key="payer"
+                      class="tab-btn min-h-[40px] flex-1 whitespace-nowrap rounded-lg px-2.5 py-2 text-center text-xs font-semibold"
+                    >
+                      Payer &amp; Prior Auth
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      id="focus-tab-team"
+                      aria-selected="false"
+                      aria-controls="focus-panel"
+                      data-focus-key="team"
+                      class="tab-btn min-h-[40px] flex-1 whitespace-nowrap rounded-lg px-2.5 py-2 text-center text-xs font-semibold"
+                    >
+                      Team &amp; SLA Governance
+                    </button>
+                  </div>
+
+                  <!-- Live Workflow Checkpoints Panel -->
+                  <div
+                    id="focus-panel"
+                    role="tabpanel"
+                    aria-labelledby="focus-tab-rcm"
+                    class="mt-4"
+                  >
+                    <ul id="focus-checkpoints" class="space-y-2.5"></ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SECTION 3: INTERACTIVE CORE COMPETENCIES & TECHNICAL SYSTEMS MATRIX
+           =================================================================== -->
+      <section
+        id="capabilities"
+        aria-labelledby="capabilities-heading"
+        class="border-b border-sky-400/12 py-16 sm:py-20 lg:py-24"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+            <div class="max-w-2xl">
+              <p class="font-mono-tabular text-xs font-medium tracking-[0.14em] text-cyan-400">
+                01. CORE CAPABILITIES &amp; SYSTEMS
+              </p>
+              <h2
+                id="capabilities-heading"
+                class="headline-balance mt-3 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl lg:text-4xl"
+              >
+                Core Competencies &amp; Technical Systems Matrix
+              </h2>
+              <p class="mt-3 text-base text-muted">
+                Full-cycle revenue integrity across US commercial and federal payers, EMR billing workflows, and multi-team operational governance.
+              </p>
+            </div>
+
+            <div class="font-mono-tabular text-xs text-muted">
+              Showing <span id="competency-visible-count" class="font-semibold text-cyan-400">23</span> of 23 verified capabilities
+            </div>
+          </div>
+
+          <!-- Filterable Category Tabs -->
+          <div
+            role="tablist"
+            aria-label="Filter core competencies by domain"
+            class="mt-8 flex flex-wrap gap-2 rounded-xl border border-sky-400/15 bg-surface/75 p-2"
+          >
+            <button
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-category-filter="all"
+              class="tab-btn inline-flex min-h-[40px] items-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-xs font-semibold sm:text-sm"
+            >
+              <span>All Competencies</span>
+              <span class="font-mono-tabular text-xs text-cyan-400" data-count-for="all">23</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-category-filter="rcm"
+              class="tab-btn inline-flex min-h-[40px] items-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-xs font-semibold sm:text-sm"
+            >
+              <span>Revenue Cycle Operations</span>
+              <span class="font-mono-tabular text-xs text-muted" data-count-for="rcm">5</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-category-filter="payer"
+              class="tab-btn inline-flex min-h-[40px] items-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-xs font-semibold sm:text-sm"
+            >
+              <span>Payer Network Relations</span>
+              <span class="font-mono-tabular text-xs text-muted" data-count-for="payer">6</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-category-filter="systems"
+              class="tab-btn inline-flex min-h-[40px] items-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-xs font-semibold sm:text-sm"
+            >
+              <span>EHR &amp; Payer Portals</span>
+              <span class="font-mono-tabular text-xs text-muted" data-count-for="systems">6</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-category-filter="leadership"
+              class="tab-btn inline-flex min-h-[40px] items-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 text-xs font-semibold sm:text-sm"
+            >
+              <span>Leadership &amp; Compliance</span>
+              <span class="font-mono-tabular text-xs text-muted" data-count-for="leadership">6</span>
+            </button>
+          </div>
+
+          <!-- Dynamic Competency Cards Grid -->
+          <div
+            id="competencies-grid"
+            class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+            aria-live="polite"
+          ></div>
+
+          <!-- Dedicated Verified Systems & Payer Portal Stack -->
+          <div class="mt-12 rounded-2xl border border-sky-400/18 bg-surface/85 p-6 sm:p-8">
+            <div class="flex flex-col justify-between gap-2 border-b border-sky-400/15 pb-4 sm:flex-row sm:items-center">
+              <div>
+                <h3 class="font-display text-lg font-bold tracking-tight text-ink">
+                  Verified Systems &amp; Payer Portal Stack
+                </h3>
+                <p class="mt-0.5 text-sm text-muted">
+                  Production experience across US practice management architectures, commercial payer portals, and regulatory coding frameworks.
+                </p>
+              </div>
+              <span class="font-mono-tabular text-xs font-medium text-cyan-400">
+                10 Core Platforms &amp; Standards
+              </span>
+            </div>
+
+            <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">AthenaPM</div>
+                <div class="mt-0.5 text-xs text-muted">Practice Mgmt</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">AthenaOne</div>
+                <div class="mt-0.5 text-xs text-muted">EMR Platform</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">Medicare / Medicaid</div>
+                <div class="mt-0.5 text-xs text-muted">Federal &amp; State</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">BCBS</div>
+                <div class="mt-0.5 text-xs text-muted">Payer Portal</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">Cigna</div>
+                <div class="mt-0.5 text-xs text-muted">Payer Portal</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">Aetna</div>
+                <div class="mt-0.5 text-xs text-muted">Payer Portal</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">Humana</div>
+                <div class="mt-0.5 text-xs text-muted">Payer Portal</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">CPT / HCPCS Auditing</div>
+                <div class="mt-0.5 text-xs text-muted">EOB Compliance</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">Microsoft Excel</div>
+                <div class="mt-0.5 text-xs text-muted">Data Filtering</div>
+              </div>
+              <div class="rounded-lg border border-sky-400/15 bg-canvas/70 px-3.5 py-3">
+                <div class="font-mono-tabular text-sm font-semibold text-ink">Microsoft Teams</div>
+                <div class="mt-0.5 text-xs text-muted">US Ops Sync</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SECTION 4: CHRONOLOGICAL CAREER PROGRESSION TIMELINE
+           =================================================================== -->
+      <section
+        id="experience"
+        aria-labelledby="experience-heading"
+        class="border-b border-sky-400/12 py-16 sm:py-20 lg:py-24"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="font-mono-tabular text-xs font-medium tracking-[0.14em] text-cyan-400">
+              02. CAREER PROGRESSION
+            </p>
+            <h2
+              id="experience-heading"
+              class="headline-balance mt-3 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl lg:text-4xl"
+            >
+              Chronological Healthcare Leadership Track Record
+            </h2>
+            <p class="mt-3 text-base text-muted">
+              Consistent trajectory from front-line healthcare eligibility verification to multi-team US operations supervision, earned through measurable SLA discipline and accelerated 6-month promotions.
+            </p>
+          </div>
+
+          <!-- Vertical Progression Timeline -->
+          <div class="relative mt-12">
+            <!-- Vertical connector line on desktop -->
+            <div
+              aria-hidden="true"
+              class="absolute bottom-4 left-[15px] top-4 hidden w-px bg-gradient-to-b from-cyan-400/60 via-sky-400/25 to-sky-400/10 md:block"
+            ></div>
+
+            <ol class="space-y-8">
+              <!-- Role 1: Worldwide Resource Solutions -->
+              <li class="relative md:pl-12">
+                <!-- Timeline Node -->
+                <span
+                  aria-hidden="true"
+                  class="absolute left-2 top-7 hidden h-4 w-4 items-center justify-center rounded-full border-2 border-cyan-400 bg-canvas md:flex"
+                ></span>
+
+                <article class="ops-card ops-card-interactive rounded-2xl p-6 sm:p-8">
+                  <div class="flex flex-col justify-between gap-4 border-b border-sky-400/12 pb-5 lg:flex-row lg:items-start">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-medium text-muted">
+                        <span class="font-mono-tabular text-cyan-400">April 2025 – April 2026</span>
+                        <span aria-hidden="true">·</span>
+                        <span>Healthcare &amp; Workforce Staffing Solutions</span>
+                      </div>
+                      <h3 class="mt-2 font-display text-xl font-bold tracking-tight text-ink sm:text-2xl">
+                        Worldwide Resource Solutions
+                      </h3>
+                      <p class="mt-1 text-sm font-semibold text-cyan-400 sm:text-base">
+                        Operations Supervisor
+                      </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3 font-mono-tabular text-xs text-muted">
+                      <span class="text-ink">15 FTEs Direct Oversight</span>
+                      <span aria-hidden="true" class="text-sky-400/40">/</span>
+                      <span>US Enterprise SLAs</span>
+                    </div>
+                  </div>
+
+                  <ul class="mt-5 space-y-3 text-sm leading-relaxed text-ink/90 sm:text-[15px]">
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true"></span>
+                      <span>
+                        Spearheaded administrative oversight for high-volume staffing pipelines, directly managing a team of <strong class="font-semibold text-ink">15 FTEs</strong> and ensuring fluid alignment with complex facilities.
+                      </span>
+                    </li>
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true"></span>
+                      <span>
+                        Partnered directly with US-based enterprise clients, including <strong class="font-semibold text-ink">Project Managers, Directors, and VPs</strong>, to meet rigorous service level agreements (SLAs).
+                      </span>
+                    </li>
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true"></span>
+                      <span>
+                        Authored and implemented strategic <strong class="font-semibold text-ink">Standard Operating Procedures (SOPs)</strong> to enhance quality assurance and workflow compliance metrics.
+                      </span>
+                    </li>
+                  </ul>
+                </article>
+              </li>
+
+              <!-- Role 2: Med-Metrix International -->
+              <li class="relative md:pl-12">
+                <span
+                  aria-hidden="true"
+                  class="absolute left-2 top-7 hidden h-4 w-4 items-center justify-center rounded-full border-2 border-emerald-400 bg-canvas md:flex"
+                ></span>
+
+                <article class="ops-card ops-card-interactive rounded-2xl p-6 sm:p-8">
+                  <div class="flex flex-col justify-between gap-4 border-b border-sky-400/12 pb-5 lg:flex-row lg:items-start">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-medium text-muted">
+                        <span class="font-mono-tabular text-cyan-400">November 2022 – February 2025</span>
+                        <span aria-hidden="true">·</span>
+                        <span>Healthcare Revenue Cycle Management</span>
+                      </div>
+                      <h3 class="mt-2 font-display text-xl font-bold tracking-tight text-ink sm:text-2xl">
+                        Med-Metrix International
+                      </h3>
+                      <p class="mt-1 text-sm font-semibold text-cyan-400 sm:text-base">
+                        Operations Supervisor <span class="font-normal text-muted">(Promoted from Corporate Trainer)</span>
+                      </p>
+                    </div>
+
+                    <!-- Emerald Promotion Callout with explicit directional icon (not hue-only) -->
+                    <div class="inline-flex shrink-0 items-center gap-1.5 self-start rounded-md border border-emerald-500/35 bg-emerald-500/10 px-3 py-1.5 font-mono-tabular text-xs font-semibold text-emerald-400">
+                      <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                        <polyline points="17 6 23 6 23 12"></polyline>
+                      </svg>
+                      <span>Promoted within 6 Months</span>
+                    </div>
+                  </div>
+
+                  <ul class="mt-5 space-y-3 text-sm leading-relaxed text-ink/90 sm:text-[15px]">
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true"></span>
+                      <span>
+                        Directed core medical billing and revenue cycle activities including <strong class="font-semibold text-ink">Cash Posting, Charge Entry, and Credit/Refund processes</strong> for an <strong class="font-semibold text-ink">11-FTE team</strong>.
+                      </span>
+                    </li>
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" aria-hidden="true"></span>
+                      <span>
+                        Promoted from Corporate Trainer to Operations Supervisor within <strong class="font-semibold text-ink">6 months</strong> to run comprehensive workflow alignments and metric reviews.
+                      </span>
+                    </li>
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true"></span>
+                      <span>
+                        Developed comprehensive onboarding and continuous training programs on the <strong class="font-semibold text-ink">AthenaPM and AthenaOne</strong> EMR architectures to minimize billing leakage.
+                      </span>
+                    </li>
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true"></span>
+                      <span>
+                        Utilized advanced data filters to investigate <strong class="font-semibold text-ink">Explanation of Benefits (EOB)</strong> anomalies, ensuring compliance with <strong class="font-semibold text-ink">CPT and HCPCS</strong> structural frameworks.
+                      </span>
+                    </li>
+                  </ul>
+                </article>
+              </li>
+
+              <!-- Role 3: Teleperformance -->
+              <li class="relative md:pl-12">
+                <span
+                  aria-hidden="true"
+                  class="absolute left-2 top-7 hidden h-4 w-4 items-center justify-center rounded-full border-2 border-emerald-400 bg-canvas md:flex"
+                ></span>
+
+                <article class="ops-card ops-card-interactive rounded-2xl p-6 sm:p-8">
+                  <div class="flex flex-col justify-between gap-4 border-b border-sky-400/12 pb-5 lg:flex-row lg:items-start">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-medium text-muted">
+                        <span class="font-mono-tabular text-cyan-400">July 2021 – July 2022</span>
+                        <span aria-hidden="true">·</span>
+                        <span>Healthcare Customer Service Operations</span>
+                      </div>
+                      <h3 class="mt-2 font-display text-xl font-bold tracking-tight text-ink sm:text-2xl">
+                        Teleperformance
+                      </h3>
+                      <p class="mt-1 text-sm font-semibold text-cyan-400 sm:text-base">
+                        Subject Matter Expert <span class="font-normal text-muted">(Promoted from CSR)</span>
+                      </p>
+                    </div>
+
+                    <div class="inline-flex shrink-0 items-center gap-1.5 self-start rounded-md border border-emerald-500/35 bg-emerald-500/10 px-3 py-1.5 font-mono-tabular text-xs font-semibold text-emerald-400">
+                      <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                        <polyline points="17 6 23 6 23 12"></polyline>
+                      </svg>
+                      <span>Accelerated to SME in 6 Months</span>
+                    </div>
+                  </div>
+
+                  <ul class="mt-5 space-y-3 text-sm leading-relaxed text-ink/90 sm:text-[15px]">
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400" aria-hidden="true"></span>
+                      <span>
+                        Accelerated into a <strong class="font-semibold text-ink">Subject Matter Expert (SME)</strong> position within 6 months of hire due to exceptional performance in medical verification parameters.
+                      </span>
+                    </li>
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true"></span>
+                      <span>
+                        Evaluated front-line eligibility metrics, <strong class="font-semibold text-ink">prior authorizations</strong>, medication refills, and member insurance coverage guidelines.
+                      </span>
+                    </li>
+                    <li class="flex gap-3">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-400" aria-hidden="true"></span>
+                      <span>
+                        Coordinated escalations across complex regulatory pipelines involving <strong class="font-semibold text-ink">Medicare, Medicaid, and multi-state pharmacy networks</strong>.
+                      </span>
+                    </li>
+                  </ul>
+                </article>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SECTION 5: EDUCATION, LEADERSHIP PROFILE & CLOSING LINKEDIN BANNER
+           =================================================================== -->
+      <section
+        id="credentials"
+        aria-labelledby="credentials-heading"
+        class="py-16 sm:py-20 lg:py-24"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <p class="font-mono-tabular text-xs font-medium tracking-[0.14em] text-cyan-400">
+              03. EDUCATION &amp; LEADERSHIP CREDENTIALS
+            </p>
+            <h2
+              id="credentials-heading"
+              class="headline-balance mt-3 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl lg:text-4xl"
+            >
+              Academic Foundation &amp; Executive Leadership Assessments
+            </h2>
+            <p class="mt-3 text-base text-muted">
+              Structured analytical grounding paired with validated behavioral and executive decision-making frameworks.
+            </p>
+          </div>
+
+          <!-- 3-Card Credentials & Behavioral Leadership Grid -->
+          <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+            <!-- Credential 1 -->
+            <article class="ops-card ops-card-interactive flex flex-col justify-between rounded-2xl p-6">
+              <div>
+                <div class="font-mono-tabular text-xs text-muted">
+                  Academic Degree · Graduated 2022
+                </div>
+                <h3 class="mt-3 font-display text-xl font-bold leading-snug text-ink">
+                  Bachelor of Arts in Political Science
+                </h3>
+                <p class="mt-1.5 text-sm font-medium text-cyan-400">
+                  University of Manila
+                </p>
+                <p class="mt-4 text-sm leading-relaxed text-muted">
+                  Analytical policy, institutional governance, and regulatory navigation foundation supporting US healthcare compliance and multi-state payer escalations.
+                </p>
+              </div>
+              <div class="mt-6 border-t border-sky-400/12 pt-4 font-mono-tabular text-xs text-muted">
+                Policy &amp; Regulatory Analysis
+              </div>
+            </article>
+
+            <!-- Credential 2 -->
+            <article class="ops-card ops-card-interactive flex flex-col justify-between rounded-2xl p-6">
+              <div>
+                <div class="font-mono-tabular text-xs text-muted">
+                  Leadership Profile · 16Personalities Assessment
+                </div>
+                <h3 class="mt-3 font-display text-xl font-bold leading-snug text-ink">
+                  ENTJ-A (Commander) Leadership Profile
+                </h3>
+                <p class="mt-1.5 text-sm font-medium text-cyan-400">
+                  Strategic Leadership &amp; Corporate Decisions
+                </p>
+                <p class="mt-4 text-sm leading-relaxed text-muted">
+                  Decisive operational execution, systems-level workflow optimization, and confident stakeholder communication across US Project Managers, Directors, and VPs.
+                </p>
+              </div>
+              <div class="mt-6 border-t border-sky-400/12 pt-4 font-mono-tabular text-xs text-muted">
+                Executive Decision Architecture
+              </div>
+            </article>
+
+            <!-- Credential 3 -->
+            <article class="ops-card ops-card-interactive flex flex-col justify-between rounded-2xl p-6">
+              <div>
+                <div class="font-mono-tabular text-xs text-muted">
+                  Behavioral Certificate · Tony Robbins Assessments
+                </div>
+                <h3 class="mt-3 font-display text-xl font-bold leading-snug text-ink">
+                  DISC Behavioral Assessment Certificate
+                </h3>
+                <p class="mt-1.5 text-sm font-medium text-cyan-400">
+                  Advanced Team Dynamics &amp; Motivation
+                </p>
+                <p class="mt-4 text-sm leading-relaxed text-muted">
+                  Structured coaching and behavioral alignment for multi-functional teams up to 15 FTEs—driving onboarding velocity, accountability, and quality adherence.
+                </p>
+              </div>
+              <div class="mt-6 border-t border-sky-400/12 pt-4 font-mono-tabular text-xs text-muted">
+                Multi-FTE Coaching &amp; Alignment
+              </div>
+            </article>
+          </div>
+
+          <!-- High-Contrast Closing Conversion Banner -->
+          <div class="telemetry-card mt-14 overflow-hidden rounded-2xl p-7 sm:p-10 lg:p-12">
+            <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+              <div class="lg:col-span-8">
+                <p class="font-mono-tabular text-xs font-medium tracking-[0.14em] text-cyan-400">
+                  OPEN FOR US HEALTHCARE RCM &amp; OPERATIONS ENGAGEMENTS
+                </p>
+                <h2 class="headline-balance mt-3 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl lg:text-[2.15rem]">
+                  Ready to eliminate billing leakage and scale your healthcare operations?
+                </h2>
+                <p class="mt-3 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+                  Whether you are a US healthcare organization, medical billing director, or enterprise staffing partner seeking an experienced RCM Operations Supervisor or senior Medical Virtual Assistant, connect directly on LinkedIn to discuss operational alignment.
+                </p>
+              </div>
+
+              <div class="flex flex-col items-start gap-3 lg:col-span-4 lg:items-end">
+                <a
+                  href="https://www.linkedin.com/in/work-araquel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-linkedin inline-flex min-h-[50px] w-full items-center justify-center gap-2.5 whitespace-nowrap rounded-lg px-6 py-3.5 text-sm sm:w-auto sm:text-base"
+                >
+                  <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+                    />
+                  </svg>
+                  <span>Connect on LinkedIn</span>
+                </a>
+                <span class="font-mono-tabular text-xs text-muted">
+                  linkedin.com/in/work-araquel
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER: CLEAN ATS CONTACT STRIP (SECONDARY CONTACT DETAILS)
+         ===================================================================== -->
+    <footer class="border-t border-sky-400/15 bg-canvas/95">
+      <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+          <!-- Brand mark -->
+          <div class="flex items-center gap-3">
+            <span
+              class="flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-cyan-400/35 bg-surface font-display text-xs font-bold text-cyan-400"
+              aria-hidden="true"
+            >
+              AR
+            </span>
+            <div>
+              <div class="font-display text-sm font-bold text-ink">Arvin Raquel</div>
+              <div class="text-xs text-muted">Healthcare RCM &amp; Operations Specialist · Medical Virtual Assistant</div>
+            </div>
+          </div>
+
+          <!-- Recruiter & ATS Direct Contact Strip -->
+          <div
+            aria-label="Recruiter and ATS contact details"
+            class="flex flex-wrap items-center gap-x-4 gap-y-3 text-xs sm:text-sm"
+          >
+            <span class="font-mono-tabular text-muted">Philippines</span>
+            <span aria-hidden="true" class="text-sky-400/35">•</span>
+
+            <a
+              href="tel:09471460915"
+              class="font-mono-tabular text-ink transition-colors hover:text-cyan-400"
+            >
+              09471460915
+            </a>
+            <span aria-hidden="true" class="text-sky-400/35">•</span>
+
+            <div class="inline-flex flex-wrap items-center gap-2">
+              <a
+                href="mailto:work.araquel@gmail.com"
+                class="font-mono-tabular text-ink transition-colors hover:text-cyan-400"
+              >
+                work.araquel@gmail.com
+              </a>
+              <button
+                id="copy-email-btn"
+                type="button"
+                aria-label="Copy email address work.araquel@gmail.com"
+                class="inline-flex min-h-[34px] items-center gap-1.5 whitespace-nowrap rounded-md border border-sky-400/25 bg-surface px-2.5 py-1 font-mono-tabular text-xs font-medium text-cyan-400 transition-colors hover:border-cyan-400/60 hover:bg-surface-elevated"
+              >
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-email-label">Copy Email</span>
+              </button>
+            </div>
+            <span aria-hidden="true" class="text-sky-400/35">•</span>
+
+            <a
+              href="https://www.linkedin.com/in/work-araquel"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-mono-tabular text-cyan-400 transition-colors hover:text-ink"
+            >
+              linkedin.com/in/work-araquel
+            </a>
+          </div>
+        </div>
+
+        <div class="mt-8 flex flex-col justify-between gap-2 border-t border-sky-400/10 pt-6 text-xs text-muted sm:flex-row sm:items-center">
+          <p>&copy; 2026 Arvin Raquel. All rights reserved.</p>
+          <p class="font-mono-tabular">Direct ATS Reference · US Healthcare RCM &amp; Operations</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Copy Email Toast Confirmation -->
+    <div
+      id="copy-toast"
+      role="status"
+      aria-live="polite"
+      class="copy-toast fixed bottom-5 right-5 z-50 flex items-center gap-2.5 rounded-lg border border-emerald-500/40 bg-surface px-4 py-3 text-sm font-medium text-ink shadow-2xl"
+    >
+      <svg class="h-4 w-4 shrink-0 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+      <span>Copied <strong class="font-mono-tabular text-emerald-400">work.araquel@gmail.com</strong> to clipboard</span>
+    </div>
+
+    <!-- Vanilla JavaScript: Interactive Focus Inspector, Competency Filters, Scroll-Spy, Mobile Drawer & Copy Email -->
+    <script>
+      (function () {
+        'use strict';
+
+        /* -------------------------------------------------------------------
+         * 1. HERO INTERACTIVE OPERATIONAL FOCUS MATRIX
+         * ------------------------------------------------------------------- */
+        const operationalFocusData = {
+          rcm: {
+            label: 'Billing & Revenue Integrity',
+            checkpoints: [
+              {
+                title: 'Cash Posting & EFT Reconciliation',
+                detail: 'Accurate payment posting, remittance matching, and electronic fund transfer reconciliation.',
+                tag: 'Cash Flow',
+              },
+              {
+                title: 'Charge Entry & Claims Adjudication',
+                detail: 'Clean front-end charge capture and claims follow-through designed to prevent revenue leakage.',
+                tag: 'Clean Claims',
+              },
+              {
+                title: 'EOB Anomaly Auditing (CPT / HCPCS)',
+                detail: 'Advanced Excel data filtering to investigate EOB discrepancies within CPT & HCPCS frameworks.',
+                tag: 'Audit Precision',
+              },
+              {
+                title: 'Credit, Refund & AthenaPM/One Mastery',
+                detail: 'End-to-end credit balance resolution and EMR billing governance across AthenaPM & AthenaOne.',
+                tag: 'Zero Leakage',
+              },
+            ],
+          },
+          payer: {
+            label: 'US Payer & Coverage Navigation',
+            checkpoints: [
+              {
+                title: 'Commercial Payer Portal Execution',
+                detail: 'Direct claim status, benefit checks, and appeals across BCBS, Cigna, Aetna, and Humana portals.',
+                tag: '4 Major Payers',
+              },
+              {
+                title: 'Medicare & Medicaid Escalation Pipelines',
+                detail: 'Regulatory escalation management across federal/state plans and multi-state pharmacy networks.',
+                tag: 'Regulatory',
+              },
+              {
+                title: 'Prior Authorizations & Insurance Verification',
+                detail: 'Front-line eligibility evaluation, authorization tracking, and coverage guideline validation.',
+                tag: 'Pre-Service',
+              },
+              {
+                title: 'Coordination of Benefits (COB) & Disputes',
+                detail: 'Complex primary/secondary payer alignment and dispute resolution to accelerate collections.',
+                tag: 'COB Control',
+              },
+            ],
+          },
+          team: {
+            label: 'Multi-FTE Operations & SLA Leadership',
+            checkpoints: [
+              {
+                title: 'Multi-Functional Team Oversight (11–15 FTEs)',
+                detail: 'Direct supervision of billing specialists and high-volume healthcare staffing pipelines.',
+                tag: '15 FTE Peak',
+              },
+              {
+                title: 'Strategic SOP Creation & QA Compliance',
+                detail: 'Authoring actionable Standard Operating Procedures that standardize quality assurance metrics.',
+                tag: 'SOP Governance',
+              },
+              {
+                title: 'US Executive Stakeholder Alignment',
+                detail: 'Direct SLA partnership with US Project Managers, Directors, and VPs across complex facilities.',
+                tag: 'Enterprise SLA',
+              },
+              {
+                title: 'AthenaPM / AthenaOne Onboarding & Coaching',
+                detail: 'Continuous EMR training programs and DISC-informed coaching built on 6-month fast-track rigor.',
+                tag: 'Enablement',
+              },
+            ],
+          },
+        };
+
+        const focusTabs = document.querySelectorAll('[data-focus-key]');
+        const focusListEl = document.getElementById('focus-checkpoints');
+        const focusPanelEl = document.getElementById('focus-panel');
+        const focusScopeLabel = document.getElementById('focus-scope-label');
+
+        function renderOperationalFocus(key) {
+          const dataset = operationalFocusData[key];
+          if (!dataset || !focusListEl) return;
+
+          focusTabs.forEach((btn) => {
+            const isSelected = btn.getAttribute('data-focus-key') === key;
+            btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            if (isSelected && focusPanelEl) {
+              focusPanelEl.setAttribute('aria-labelledby', btn.id);
+            }
+          });
+
+          if (focusScopeLabel) {
+            focusScopeLabel.textContent = dataset.label;
+          }
+
+          focusListEl.innerHTML = '';
+          dataset.checkpoints.forEach((item) => {
+            const li = document.createElement('li');
+            li.className =
+              'panel-enter flex items-start justify-between gap-3 rounded-lg border border-sky-400/12 bg-canvas/70 px-3.5 py-2.5';
+            li.innerHTML = `
+              <div class="flex items-start gap-2.5 min-w-0">
+                <svg class="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <div class="min-w-0">
+                  <div class="text-xs font-semibold text-ink sm:text-[13px]">${item.title}</div>
+                  <p class="mt-0.5 text-xs leading-relaxed text-muted">${item.detail}</p>
+                </div>
+              </div>
+              <span class="hidden shrink-0 font-mono-tabular text-[11px] font-medium text-cyan-400 sm:inline">${item.tag}</span>
+            `;
+            focusListEl.appendChild(li);
+          });
+        }
+
+        focusTabs.forEach((btn, idx) => {
+          btn.addEventListener('click', () => {
+            renderOperationalFocus(btn.getAttribute('data-focus-key'));
+          });
+          btn.addEventListener('keydown', (event) => {
+            if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+              event.preventDefault();
+              const delta = event.key === 'ArrowRight' ? 1 : -1;
+              const nextBtn = focusTabs[(idx + delta + focusTabs.length) % focusTabs.length];
+              nextBtn.focus();
+              renderOperationalFocus(nextBtn.getAttribute('data-focus-key'));
+            }
+          });
+        });
+
+        renderOperationalFocus('rcm');
+
+        /* -------------------------------------------------------------------
+         * 2. INTERACTIVE CORE COMPETENCIES & TECHNICAL SYSTEMS MATRIX
+         * ------------------------------------------------------------------- */
+        const competencies = [
+          // Revenue Cycle Operations (5)
+          {
+            category: 'rcm',
+            categoryLabel: 'Revenue Cycle Operations',
+            title: 'Cash Posting',
+            summary: 'High-accuracy payment reconciliation and line-item posting across US medical billing ledgers.',
+          },
+          {
+            category: 'rcm',
+            categoryLabel: 'Revenue Cycle Operations',
+            title: 'Charge Entry',
+            summary: 'Clean-claim charge capture verifying modifier integrity, CPT/HCPCS codes, and payer rules.',
+          },
+          {
+            category: 'rcm',
+            categoryLabel: 'Revenue Cycle Operations',
+            title: 'Credit & Refund Processes',
+            summary: 'Structured credit balance auditing, payer recoupment tracking, and compliant refund workflows.',
+          },
+          {
+            category: 'rcm',
+            categoryLabel: 'Revenue Cycle Operations',
+            title: 'Claims Adjudication',
+            summary: 'End-to-end claim review, denial root-cause resolution, and complex payer dispute handling.',
+          },
+          {
+            category: 'rcm',
+            categoryLabel: 'Revenue Cycle Operations',
+            title: 'Electronic Fund Transfer (EFT)',
+            summary: 'ERA/EFT reconciliation ensuring every electronic remittance matches posted revenue.',
+          },
+
+          // Payer Network Relations (6)
+          {
+            category: 'payer',
+            categoryLabel: 'Payer Network Relations',
+            title: 'Medicare',
+            summary: 'Navigating federal Medicare coverage guidelines, regulatory escalations, and reimbursement standards.',
+          },
+          {
+            category: 'payer',
+            categoryLabel: 'Payer Network Relations',
+            title: 'Medicaid',
+            summary: 'Managing state-specific Medicaid eligibility pipelines and multi-state pharmacy network escalations.',
+          },
+          {
+            category: 'payer',
+            categoryLabel: 'Payer Network Relations',
+            title: 'Coordination of Benefits (COB)',
+            summary: 'Resolving primary and secondary payer order-of-benefits to prevent payment holds and denials.',
+          },
+          {
+            category: 'payer',
+            categoryLabel: 'Payer Network Relations',
+            title: 'Prior Authorization',
+            summary: 'Managing clinical support submissions, authorization tracking, and pre-service clearance metrics.',
+          },
+          {
+            category: 'payer',
+            categoryLabel: 'Payer Network Relations',
+            title: 'Insurance Verification',
+            summary: 'Front-line member eligibility validation, plan benefit verification, and coverage parameter checks.',
+          },
+          {
+            category: 'payer',
+            categoryLabel: 'Payer Network Relations',
+            title: 'EOB Discrepancies',
+            summary: 'Deep-dive investigation of Explanation of Benefits anomalies using data filters and CPT/HCPCS rules.',
+          },
+
+          // EHR & Payer Portals (6)
+          {
+            category: 'systems',
+            categoryLabel: 'EHR & Payer Portals',
+            title: 'AthenaPM',
+            summary: 'Hands-on mastery and staff training across Athena Practice Management billing and RCM workflows.',
+          },
+          {
+            category: 'systems',
+            categoryLabel: 'EHR & Payer Portals',
+            title: 'AthenaOne',
+            summary: 'Clinical and billing architecture alignment in AthenaOne to eliminate downstream revenue leakage.',
+          },
+          {
+            category: 'systems',
+            categoryLabel: 'EHR & Payer Portals',
+            title: 'Blue Cross Blue Shield (BCBS)',
+            summary: 'Direct portal navigation for eligibility checks, claim status verification, and payer follow-up.',
+          },
+          {
+            category: 'systems',
+            categoryLabel: 'EHR & Payer Portals',
+            title: 'Cigna Portal Environment',
+            summary: 'Commercial payer portal execution covering coverage verification, authorizations, and EOB review.',
+          },
+          {
+            category: 'systems',
+            categoryLabel: 'EHR & Payer Portals',
+            title: 'Aetna Portal Environment',
+            summary: 'Streamlined claim adjudication lookups, benefit checks, and discrepancy resolution in Aetna portals.',
+          },
+          {
+            category: 'systems',
+            categoryLabel: 'EHR & Payer Portals',
+            title: 'Humana Portal Environment',
+            summary: 'Direct commercial and Medicare Advantage portal workflows for timely claim and coverage validation.',
+          },
+
+          // Leadership & Compliance (6)
+          {
+            category: 'leadership',
+            categoryLabel: 'Leadership & Compliance',
+            title: 'SOP Creation',
+            summary: 'Authoring and rolling out strategic Standard Operating Procedures that codify best practices.',
+          },
+          {
+            category: 'leadership',
+            categoryLabel: 'Leadership & Compliance',
+            title: 'Quality Assurance',
+            summary: 'Structured audit scorecards, metric reviews, and compliance enforcement across 11–15 FTE teams.',
+          },
+          {
+            category: 'leadership',
+            categoryLabel: 'Leadership & Compliance',
+            title: 'Workflow Realignment',
+            summary: 'Diagnosing bottlenecks across billing and staffing pipelines to improve SLA throughput.',
+          },
+          {
+            category: 'leadership',
+            categoryLabel: 'Leadership & Compliance',
+            title: 'Stakeholder Management',
+            summary: 'Direct executive reporting and operational alignment with US Project Managers, Directors, and VPs.',
+          },
+          {
+            category: 'leadership',
+            categoryLabel: 'Leadership & Compliance',
+            title: 'Microsoft Excel',
+            summary: 'Advanced data filtering, EOB anomaly isolation, and KPI tracking spreadsheets for billing audits.',
+          },
+          {
+            category: 'leadership',
+            categoryLabel: 'Leadership & Compliance',
+            title: 'Microsoft Teams',
+            summary: 'Real-time cross-border coordination, daily huddles, and enterprise client communication.',
+          },
+        ];
+
+        const gridEl = document.getElementById('competencies-grid');
+        const filterButtons = document.querySelectorAll('[data-category-filter]');
+        const visibleCountEl = document.getElementById('competency-visible-count');
+
+        function renderCompetencies(filterKey) {
+          if (!gridEl) return;
+
+          const filtered =
+            filterKey === 'all'
+              ? competencies
+              : competencies.filter((item) => item.category === filterKey);
+
+          filterButtons.forEach((btn) => {
+            const isSelected = btn.getAttribute('data-category-filter') === filterKey;
+            btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            const badgeCount = btn.querySelector('[data-count-for]');
+            if (badgeCount) {
+              badgeCount.className = isSelected
+                ? 'font-mono-tabular text-xs text-cyan-400'
+                : 'font-mono-tabular text-xs text-muted';
+            }
+          });
+
+          if (visibleCountEl) {
+            visibleCountEl.textContent = String(filtered.length);
+          }
+
+          gridEl.innerHTML = '';
+          filtered.forEach((item) => {
+            const card = document.createElement('article');
+            card.className = 'ops-card ops-card-interactive panel-enter rounded-xl p-5';
+            card.innerHTML = `
+              <div class="font-mono-tabular text-[11px] font-medium text-cyan-400">
+                ${item.categoryLabel}
+              </div>
+              <h3 class="mt-2 font-display text-base font-bold tracking-tight text-ink">
+                ${item.title}
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-muted">
+                ${item.summary}
+              </p>
+            `;
+            gridEl.appendChild(card);
+          });
+        }
+
+        filterButtons.forEach((btn, idx) => {
+          btn.addEventListener('click', () => {
+            renderCompetencies(btn.getAttribute('data-category-filter'));
+          });
+          btn.addEventListener('keydown', (event) => {
+            if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+              event.preventDefault();
+              const delta = event.key === 'ArrowRight' ? 1 : -1;
+              const nextBtn = filterButtons[(idx + delta + filterButtons.length) % filterButtons.length];
+              nextBtn.focus();
+              renderCompetencies(nextBtn.getAttribute('data-category-filter'));
+            }
+          });
+        });
+
+        renderCompetencies('all');
+
+        /* -------------------------------------------------------------------
+         * 3. ACTIVE SECTION SCROLL-SPY FOR STICKY NAVIGATION
+         * ------------------------------------------------------------------- */
+        const navLinks = document.querySelectorAll('[data-nav-section]');
+        const sectionIds = ['metrics', 'capabilities', 'experience', 'credentials'];
+        const sections = sectionIds
+          .map((id) => document.getElementById(id))
+          .filter(Boolean);
+
+        function setActiveNav(activeId) {
+          navLinks.forEach((link) => {
+            const isCurrent = link.getAttribute('data-nav-section') === activeId;
+            if (isCurrent) {
+              link.setAttribute('aria-current', 'true');
+            } else {
+              link.removeAttribute('aria-current');
+            }
+          });
+        }
+
+        if ('IntersectionObserver' in window && sections.length > 0) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              const visible = entries
+                .filter((entry) => entry.isIntersecting)
+                .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+              if (visible.length > 0) {
+                setActiveNav(visible[0].target.id);
+              }
+            },
+            {
+              rootMargin: '-22% 0px -55% 0px',
+              threshold: [0.1, 0.35, 0.6],
+            }
+          );
+
+          sections.forEach((section) => observer.observe(section));
+          setActiveNav('metrics');
+        }
+
+        /* -------------------------------------------------------------------
+         * 4. RESPONSIVE MOBILE MENU DRAWER
+         * ------------------------------------------------------------------- */
+        const menuToggleBtn = document.getElementById('mobile-menu-toggle');
+        const mobileDrawer = document.getElementById('mobile-nav-drawer');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+        const mobileLinks = document.querySelectorAll('[data-mobile-nav-link]');
+
+        function setMobileMenu(open) {
+          if (!menuToggleBtn || !mobileDrawer) return;
+          menuToggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          menuToggleBtn.setAttribute(
+            'aria-label',
+            open ? 'Close navigation menu' : 'Open navigation menu'
+          );
+          mobileDrawer.classList.toggle('hidden', !open);
+          if (iconOpen) iconOpen.classList.toggle('hidden', open);
+          if (iconClose) iconClose.classList.toggle('hidden', !open);
+        }
+
+        if (menuToggleBtn) {
+          menuToggleBtn.addEventListener('click', () => {
+            const isCurrentlyOpen = menuToggleBtn.getAttribute('aria-expanded') === 'true';
+            setMobileMenu(!isCurrentlyOpen);
+          });
+        }
+
+        mobileLinks.forEach((link) => {
+          link.addEventListener('click', () => setMobileMenu(false));
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape') {
+            setMobileMenu(false);
+          }
+        });
+
+        /* -------------------------------------------------------------------
+         * 5. ONE-CLICK COPY EMAIL WITH TOAST CONFIRMATION
+         * ------------------------------------------------------------------- */
+        const copyBtn = document.getElementById('copy-email-btn');
+        const copyLabel = document.getElementById('copy-email-label');
+        const copyToast = document.getElementById('copy-toast');
+        const emailAddress = 'work.araquel@gmail.com';
+        let toastTimer = null;
+
+        function showCopyFeedback() {
+          if (copyLabel) copyLabel.textContent = 'Copied';
+          if (copyToast) copyToast.classList.add('is-visible');
+
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => {
+            if (copyLabel) copyLabel.textContent = 'Copy Email';
+            if (copyToast) copyToast.classList.remove('is-visible');
+          }, 2600);
+        }
+
+        function fallbackCopyText(text) {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = text;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'fixed';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          try {
+            document.execCommand('copy');
+            showCopyFeedback();
+          } catch (_err) {
+            if (copyLabel) copyLabel.textContent = 'Select Email';
+          } finally {
+            document.body.removeChild(tempInput);
+          }
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener('click', () => {
+            if (navigator.clipboard && window.isSecureContext) {
+              navigator.clipboard
+                .writeText(emailAddress)
+                .then(showCopyFeedback)
+                .catch(() => fallbackCopyText(emailAddress));
+            } else {
+              fallbackCopyText(emailAddress);
+            }
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
